@@ -1,0 +1,142 @@
+[
+  {
+    "id": 101,
+    "question": "What is a healthy daily fitness routine for beginners?",
+    "answer": "A healthy beginner fitness routine includes 30 minutes of walking, 10–15 minutes of stretching, light strength exercises, and proper hydration.",
+    "category": "Fitness",
+    "keywords": ["fitness routine", "beginner workout", "exercise"]
+  },
+  {
+    "id": 102,
+    "question": "How much exercise is recommended daily?",
+    "answer": "Adults should aim for at least 30 minutes of moderate exercise five days a week for good health.",
+    "category": "Exercise",
+    "keywords": ["daily exercise", "health", "fitness"]
+  },
+  {
+    "id": 103,
+    "question": "What are the benefits of regular exercise?",
+    "answer": "Regular exercise improves heart health, strengthens muscles, reduces stress, improves sleep, and helps maintain a healthy weight.",
+    "category": "Exercise",
+    "keywords": ["exercise benefits", "healthy lifestyle", "fitness"]
+  },
+  {
+    "id": 104,
+    "question": "What foods should be included in a healthy diet?",
+    "answer": "A healthy diet should include fruits, vegetables, whole grains, lean proteins, healthy fats, and adequate water intake.",
+    "category": "Healthy Diet",
+    "keywords": ["healthy food", "nutrition", "balanced diet"]
+  },
+  {
+    "id": 105,
+    "question": "Why is breakfast important?",
+    "answer": "Breakfast provides energy, improves concentration, supports metabolism, and helps maintain stable blood sugar levels.",
+    "category": "Healthy Diet",
+    "keywords": ["breakfast", "nutrition", "health"]
+  },
+  {
+    "id": 106,
+    "question": "What is a balanced diet?",
+    "answer": "A balanced diet contains carbohydrates, proteins, fats, vitamins, minerals, and fiber in appropriate proportions.",
+    "category": "Nutrition",
+    "keywords": ["balanced diet", "nutrition", "healthy eating"]
+  },
+  {
+    "id": 107,
+    "question": "How much water should a person drink daily?",
+    "answer": "Most adults should drink around 2 to 3 liters of water daily depending on activity level and weather conditions.",
+    "category": "Hydration",
+    "keywords": ["water intake", "hydration", "health"]
+  },
+  {
+    "id": 108,
+    "question": "What are healthy sources of protein?",
+    "answer": "Healthy protein sources include eggs, chicken, fish, lentils, beans, yogurt, nuts, and milk.",
+    "category": "Nutrition",
+    "keywords": ["protein", "healthy food", "diet"]
+  },
+  {
+    "id": 109,
+    "question": "What exercises help reduce belly fat?",
+    "answer": "Cardio exercises such as jogging, cycling, brisk walking, and strength training help reduce belly fat when combined with a healthy diet.",
+    "category": "Weight Loss",
+    "keywords": ["belly fat", "cardio", "weight loss"]
+  },
+  {
+    "id": 110,
+    "question": "What are the benefits of walking daily?",
+    "answer": "Daily walking improves cardiovascular health, supports weight loss, reduces stress, and improves stamina.",
+    "category": "Exercise",
+    "keywords": ["walking", "fitness", "health"]
+  },
+  {
+    "id": 111,
+    "question": "How does exercise improve mental health?",
+    "answer": "Exercise releases endorphins that reduce stress, anxiety, and depression while improving mood and sleep quality.",
+    "category": "Mental Health",
+    "keywords": ["exercise", "mental health", "stress relief"]
+  },
+  {
+    "id": 112,
+    "question": "What foods should be avoided for a healthy lifestyle?",
+    "answer": "People should limit sugary drinks, junk food, excessive salt, processed foods, and trans fats.",
+    "category": "Healthy Diet",
+    "keywords": ["junk food", "healthy eating", "diet"]
+  },
+  {
+    "id": 113,
+    "question": "What is the importance of stretching before exercise?",
+    "answer": "Stretching improves flexibility, reduces injury risk, and prepares muscles for physical activity.",
+    "category": "Exercise",
+    "keywords": ["stretching", "warm-up", "fitness"]
+  },
+  {
+    "id": 114,
+    "question": "What are healthy snacks for fitness enthusiasts?",
+    "answer": "Healthy snacks include fruits, nuts, yogurt, boiled eggs, oats, and peanut butter sandwiches.",
+    "category": "Healthy Diet",
+    "keywords": ["healthy snacks", "fitness diet", "nutrition"]
+  },
+  {
+    "id": 115,
+    "question": "How important is sleep for fitness?",
+    "answer": "Sleep is essential for muscle recovery, hormone balance, mental health, and overall physical performance.",
+    "category": "Fitness",
+    "keywords": ["sleep", "recovery", "fitness health"]
+  },
+  {
+    "id": 116,
+    "question": "What are simple home exercises for beginners?",
+    "answer": "Simple home exercises include squats, push-ups, jumping jacks, planks, lunges, and stretching exercises.",
+    "category": "Home Workout",
+    "keywords": ["home workout", "beginner exercise", "fitness"]
+  },
+  {
+    "id": 117,
+    "question": "How can people maintain motivation for exercise?",
+    "answer": "People can stay motivated by setting realistic goals, following routines, tracking progress, and exercising with friends.",
+    "category": "Fitness Motivation",
+    "keywords": ["motivation", "exercise goals", "fitness routine"]
+  },
+  {
+    "id": 118,
+    "question": "What are healthy carbohydrate sources?",
+    "answer": "Healthy carbohydrate sources include brown rice, oats, whole wheat bread, fruits, vegetables, and sweet potatoes.",
+    "category": "Nutrition",
+    "keywords": ["carbohydrates", "healthy food", "energy"]
+  },
+  {
+    "id": 119,
+    "question": "Why is physical activity important for students?",
+    "answer": "Physical activity improves concentration, energy levels, mental health, and overall academic performance.",
+    "category": "Student Health",
+    "keywords": ["students", "exercise", "health"]
+  },
+  {
+    "id": 120,
+    "question": "What are the signs of an unhealthy diet?",
+    "answer": "Signs include fatigue, weight gain, digestive issues, low energy, poor sleep, and frequent illness.",
+    "category": "Healthy Diet",
+    "keywords": ["unhealthy diet", "nutrition", "health problems"]
+  }
+]

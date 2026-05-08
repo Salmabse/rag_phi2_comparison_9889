@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "What are the symptoms of heatstroke?",
+    "answer": "Symptoms of heatstroke include high body temperature, dizziness, confusion, rapid heartbeat, nausea, and unconsciousness.",
+    "category": "Heatstroke",
+    "keywords": ["heatstroke", "summer", "dehydration"]
+  },
+  {
+    "id": 22,
+    "question": "How can people prevent heatstroke during Pakistani summers?",
+    "answer": "People can prevent heatstroke by drinking plenty of water, avoiding direct sunlight, wearing light clothes, and staying indoors during peak heat hours.",
+    "category": "Heatstroke",
+    "keywords": ["summer safety", "heatwave", "hydration"]
+  },
+  {
+    "id": 23,
+    "question": "What are the causes of kidney stones?",
+    "answer": "Kidney stones are caused by dehydration, high salt intake, obesity, and mineral buildup in the kidneys.",
+    "category": "Kidney Diseases",
+    "keywords": ["kidney stones", "hydration", "urinary health"]
+  },
+  {
+    "id": 24,
+    "question": "What are the symptoms of kidney stones?",
+    "answer": "Symptoms include severe back pain, blood in urine, nausea, painful urination, and abdominal pain.",
+    "category": "Kidney Diseases",
+    "keywords": ["kidney pain", "stones", "urine"]
+  },
+  {
+    "id": 25,
+    "question": "What is anemia?",
+    "answer": "Anemia is a condition where the body lacks enough healthy red blood cells to carry oxygen effectively.",
+    "category": "Anemia",
+    "keywords": ["anemia", "iron deficiency", "blood"]
+  },
+  {
+    "id": 26,
+    "question": "What are common symptoms of anemia?",
+    "answer": "Symptoms include weakness, fatigue, pale skin, dizziness, headaches, and shortness of breath.",
+    "category": "Anemia",
+    "keywords": ["fatigue", "iron deficiency", "weakness"]
+  },
+  {
+    "id": 27,
+    "question": "Why is anemia common among women in Pakistan?",
+    "answer": "Anemia is common among women due to poor nutrition, iron deficiency, pregnancy-related complications, and lack of healthcare access.",
+    "category": "Women's Health",
+    "keywords": ["women health", "anemia", "nutrition"]
+  },
+  {
+    "id": 28,
+    "question": "What are the symptoms of pneumonia?",
+    "answer": "Pneumonia symptoms include cough, fever, chest pain, difficulty breathing, and chills.",
+    "category": "Respiratory Diseases",
+    "keywords": ["pneumonia", "lungs", "infection"]
+  },
+  {
+    "id": 29,
+    "question": "How can pneumonia be prevented?",
+    "answer": "Pneumonia can be prevented through vaccination, proper hygiene, avoiding smoking, and early treatment of respiratory infections.",
+    "category": "Respiratory Diseases",
+    "keywords": ["pneumonia prevention", "vaccination", "lungs"]
+  },
+  {
+    "id": 30,
+    "question": "What is polio?",
+    "answer": "Polio is a viral disease that can cause paralysis and mainly affects children under five years of age.",
+    "category": "Polio",
+    "keywords": ["polio", "vaccination", "children"]
+  },
+  {
+    "id": 31,
+    "question": "How is polio prevented?",
+    "answer": "Polio is prevented through oral polio vaccination campaigns and maintaining proper sanitation.",
+    "category": "Polio",
+    "keywords": ["polio vaccine", "immunization", "children health"]
+  },
+  {
+    "id": 32,
+    "question": "What are the symptoms of food poisoning?",
+    "answer": "Food poisoning symptoms include vomiting, diarrhea, stomach cramps, fever, and dehydration.",
+    "category": "Food Safety",
+    "keywords": ["food poisoning", "contaminated food", "health"]
+  },
+  {
+    "id": 33,
+    "question": "How can food poisoning be avoided?",
+    "answer": "Food poisoning can be avoided by eating fresh food, washing hands, cooking food properly, and storing food safely.",
+    "category": "Food Safety",
+    "keywords": ["food hygiene", "safe food", "prevention"]
+  },
+  {
+    "id": 34,
+    "question": "What are the symptoms of depression?",
+    "answer": "Symptoms of depression include sadness, loss of interest, fatigue, sleep problems, and difficulty concentrating.",
+    "category": "Mental Health",
+    "keywords": ["depression", "mental health", "stress"]
+  },
+  {
+    "id": 35,
+    "question": "Why is awareness about mental health important?",
+    "answer": "Mental health awareness helps reduce stigma, encourages treatment, and improves emotional well-being.",
+    "category": "Mental Health",
+    "keywords": ["mental awareness", "psychology", "health"]
+  },
+  {
+    "id": 36,
+    "question": "What are the symptoms of seasonal flu?",
+    "answer": "Seasonal flu symptoms include fever, cough, sore throat, runny nose, body aches, and fatigue.",
+    "category": "Flu",
+    "keywords": ["flu", "influenza", "viral infection"]
+  },
+  {
+    "id": 37,
+    "question": "How can seasonal flu be prevented?",
+    "answer": "Seasonal flu can be prevented through vaccination, hand washing, masks, and avoiding close contact with infected people.",
+    "category": "Flu",
+    "keywords": ["flu prevention", "vaccination", "health"]
+  },
+  {
+    "id": 38,
+    "question": "What are the risks of smoking?",
+    "answer": "Smoking increases the risk of lung cancer, heart disease, stroke, respiratory diseases, and weakened immunity.",
+    "category": "Smoking",
+    "keywords": ["smoking", "cancer", "lungs"]
+  },
+  {
+    "id": 39,
+    "question": "How does smoking affect passive smokers?",
+    "answer": "Passive smoking can cause respiratory diseases, asthma, heart problems, and lung infections in non-smokers.",
+    "category": "Smoking",
+    "keywords": ["passive smoking", "health risks", "lungs"]
+  },
+  {
+    "id": 40,
+    "question": "What are the symptoms of dehydration?",
+    "answer": "Symptoms include dry mouth, dizziness, dark urine, fatigue, confusion, and extreme thirst.",
+    "category": "Dehydration",
+    "keywords": ["dehydration", "water", "summer"]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "age_group": "40+",
+    "gender": "male",
+    "query": "best weight loss plan for 40+ male with belly fat",
+    "answer": "For males over 40 with abdominal fat, focus on a calorie deficit diet, high protein intake (eggs, chicken, lentils), and strength training 3-4 times per week. Include brisk walking or light cardio for 30 minutes daily. Avoid sugary drinks and refined carbs.",
+    "diet": ["high protein", "low sugar", "controlled carbs"],
+    "exercise": ["strength training", "walking", "light cardio"],
+    "tags": ["weight_loss", "belly_fat", "metabolism"]
+  },
+  {
+    "id": 2,
+    "age_group": "40+",
+    "gender": "female",
+    "query": "best diet for hormonal balance in women over 40",
+    "answer": "Women over 40 should focus on a balanced diet rich in fiber, healthy fats (nuts, olive oil), and lean proteins. Include soy products, leafy greens, and reduce processed sugar to support hormonal balance.",
+    "diet": ["fiber rich", "healthy fats", "lean protein"],
+    "exercise": ["yoga", "walking"],
+    "tags": ["hormones", "menopause", "nutrition"]
+  },
+  {
+    "id": 3,
+    "age_group": "40+",
+    "gender": "male",
+    "query": "safe workout for beginners over 40 male",
+    "answer": "Start with low-impact exercises like walking, cycling, and bodyweight training. Avoid heavy lifting initially. Warm-up and stretching are essential to prevent injury.",
+    "diet": ["balanced diet"],
+    "exercise": ["walking", "cycling", "bodyweight exercises"],
+    "tags": ["beginner", "fitness_safety"]
+  },
+  {
+    "id": 4,
+    "age_group": "40+",
+    "gender": "female",
+    "query": "how to reduce joint pain with exercise",
+    "answer": "Low-impact exercises like swimming, yoga, and stretching can reduce joint pain. Maintain a healthy weight and include omega-3 rich foods like fish and flax seeds.",
+    "diet": ["omega-3 rich foods"],
+    "exercise": ["swimming", "yoga", "stretching"],
+    "tags": ["joint_pain", "arthritis"]
+  },
+  {
+    "id": 5,
+    "age_group": "40+",
+    "gender": "male",
+    "query": "how often should a 40+ male exercise",
+    "answer": "A male over 40 should aim for at least 150 minutes of moderate exercise per week, including strength training 2-3 times weekly and cardio 3-5 times weekly.",
+    "diet": ["balanced nutrition"],
+    "exercise": ["cardio", "strength training"],
+    "tags": ["frequency", "fitness_guideline"]
+  },
+  {
+    "id": 6,
+    "age_group": "40+",
+    "gender": "female",
+    "query": "best weight loss diet for women after 40",
+    "answer": "A high-protein, low-carb diet with vegetables, fruits, and whole grains is effective. Avoid processed foods and sugary snacks. Include small frequent meals to maintain metabolism.",
+    "diet": ["low carb", "high protein", "whole foods"],
+    "exercise": ["walking", "pilates"],
+    "tags": ["weight_loss", "metabolism"]
+  },
+  {
+    "id": 7,
+    "age_group": "40+",
+    "gender": "male",
+    "query": "how to increase stamina after 40",
+    "answer": "Gradually increase cardio exercises like brisk walking, jogging, and cycling. Combine with strength training and ensure proper sleep and hydration.",
+    "diet": ["hydration", "balanced diet"],
+    "exercise": ["cardio", "cycling", "jogging"],
+    "tags": ["stamina", "endurance"]
+  },
+  {
+    "id": 8,
+    "age_group": "40+",
+    "gender": "female",
+    "query": "best exercises for menopause weight gain",
+    "answer": "Strength training, yoga, and brisk walking help manage menopause weight gain. Focus on resistance exercises to maintain muscle mass.",
+    "diet": ["high protein", "low sugar"],
+    "exercise": ["strength training", "yoga", "walking"],
+    "tags": ["menopause", "weight_gain"]
+  },
+  {
+    "id": 9,
+    "age_group": "40+",
+    "gender": "male",
+    "query": "diet to control blood pressure after 40",
+    "answer": "Reduce salt intake, eat fruits like bananas, leafy greens, oats, and lean proteins. Avoid processed foods and fried items.",
+    "diet": ["low sodium", "DASH diet style"],
+    "exercise": ["walking", "light cardio"],
+    "tags": ["blood_pressure", "heart_health"]
+  },
+  {
+    "id": 10,
+    "age_group": "40+",
+    "gender": "female",
+    "query": "how to improve metabolism after 40 female",
+    "answer": "Increase protein intake, do strength training, stay hydrated, and avoid crash diets. Eating small frequent meals can also help maintain metabolism.",
+    "diet": ["high protein", "small meals"],
+    "exercise": ["strength training", "walking"],
+    "tags": ["metabolism", "fat_loss"]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 121,
+    "question": "What is the best time to exercise?",
+    "answer": "The best time to exercise is whenever a person can stay consistent, although morning workouts may improve energy and metabolism.",
+    "category": "Fitness Routine",
+    "keywords": ["exercise timing", "morning workout", "fitness"]
+  },
+  {
+    "id": 122,
+    "question": "How does jogging benefit the body?",
+    "answer": "Jogging improves cardiovascular health, burns calories, strengthens muscles, and reduces stress.",
+    "category": "Cardio Exercise",
+    "keywords": ["jogging", "cardio", "weight loss"]
+  },
+  {
+    "id": 123,
+    "question": "What are healthy post-workout meals?",
+    "answer": "Healthy post-workout meals include chicken with rice, yogurt with fruits, eggs, smoothies, and protein-rich foods.",
+    "category": "Workout Nutrition",
+    "keywords": ["post workout", "protein", "nutrition"]
+  },
+  {
+    "id": 124,
+    "question": "Why are vegetables important in a diet?",
+    "answer": "Vegetables provide vitamins, minerals, fiber, and antioxidants that support overall health and immunity.",
+    "category": "Healthy Diet",
+    "keywords": ["vegetables", "nutrition", "healthy eating"]
+  },
+  {
+    "id": 125,
+    "question": "How can someone lose weight naturally?",
+    "answer": "Natural weight loss can be achieved through regular exercise, balanced diet, hydration, proper sleep, and avoiding processed foods.",
+    "category": "Weight Loss",
+    "keywords": ["weight loss", "healthy lifestyle", "diet"]
+  },
+  {
+    "id": 126,
+    "question": "What are the benefits of yoga?",
+    "answer": "Yoga improves flexibility, posture, breathing, stress management, and mental well-being.",
+    "category": "Yoga",
+    "keywords": ["yoga", "mental health", "flexibility"]
+  },
+  {
+    "id": 127,
+    "question": "Why is protein important for muscle growth?",
+    "answer": "Protein helps repair and build muscles after exercise and supports overall body strength.",
+    "category": "Muscle Building",
+    "keywords": ["protein", "muscle growth", "fitness"]
+  },
+  {
+    "id": 128,
+    "question": "What are examples of aerobic exercises?",
+    "answer": "Aerobic exercises include walking, running, cycling, swimming, dancing, and jumping rope.",
+    "category": "Cardio Exercise",
+    "keywords": ["aerobic", "exercise", "cardio"]
+  },
+  {
+    "id": 129,
+    "question": "How does excessive sugar affect health?",
+    "answer": "Excessive sugar intake increases the risk of obesity, diabetes, tooth decay, and heart disease.",
+    "category": "Healthy Diet",
+    "keywords": ["sugar", "diabetes", "nutrition"]
+  },
+  {
+    "id": 130,
+    "question": "What are healthy foods for heart health?",
+    "answer": "Healthy foods for heart health include oats, fish, nuts, olive oil, fruits, vegetables, and whole grains.",
+    "category": "Heart Health",
+    "keywords": ["heart health", "healthy food", "nutrition"]
+  },
+  {
+    "id": 131,
+    "question": "Why is warm-up important before exercise?",
+    "answer": "Warm-up exercises increase blood flow, prepare muscles, and reduce the risk of injuries during workouts.",
+    "category": "Exercise",
+    "keywords": ["warm-up", "injury prevention", "fitness"]
+  },
+  {
+    "id": 132,
+    "question": "What are healthy alternatives to soft drinks?",
+    "answer": "Healthy alternatives include water, fresh juices, lemon water, coconut water, and smoothies.",
+    "category": "Healthy Diet",
+    "keywords": ["soft drinks", "hydration", "healthy drinks"]
+  },
+  {
+    "id": 133,
+    "question": "How can office workers stay physically active?",
+    "answer": "Office workers can stay active by taking short walks, stretching regularly, using stairs, and doing light exercises during breaks.",
+    "category": "Lifestyle Fitness",
+    "keywords": ["office fitness", "exercise", "health"]
+  },
+  {
+    "id": 134,
+    "question": "What are the benefits of cycling?",
+    "answer": "Cycling improves heart health, strengthens leg muscles, increases stamina, and supports weight management.",
+    "category": "Fitness",
+    "keywords": ["cycling", "exercise", "cardio"]
+  },
+  {
+    "id": 135,
+    "question": "How does stress affect physical health?",
+    "answer": "Stress can increase blood pressure, weaken immunity, disturb sleep, and contribute to anxiety and depression.",
+    "category": "Mental Health",
+    "keywords": ["stress", "mental health", "wellness"]
+  },
+  {
+    "id": 136,
+    "question": "What foods help boost immunity?",
+    "answer": "Foods that boost immunity include citrus fruits, yogurt, garlic, ginger, spinach, almonds, and green tea.",
+    "category": "Nutrition",
+    "keywords": ["immunity", "healthy food", "vitamins"]
+  },
+  {
+    "id": 137,
+    "question": "What are the signs of overtraining?",
+    "answer": "Signs of overtraining include fatigue, muscle soreness, poor sleep, reduced performance, and frequent injuries.",
+    "category": "Fitness",
+    "keywords": ["overtraining", "exercise recovery", "fitness"]
+  },
+  {
+    "id": 138,
+    "question": "Why is fiber important in a diet?",
+    "answer": "Fiber improves digestion, supports heart health, controls blood sugar, and helps maintain a healthy weight.",
+    "category": "Healthy Diet",
+    "keywords": ["fiber", "digestion", "nutrition"]
+  },
+  {
+    "id": 139,
+    "question": "How can students maintain a healthy lifestyle?",
+    "answer": "Students can maintain a healthy lifestyle through balanced meals, exercise, adequate sleep, hydration, and stress management.",
+    "category": "Student Health",
+    "keywords": ["student health", "healthy lifestyle", "fitness"]
+  },
+  {
+    "id": 140,
+    "question": "What are the benefits of strength training?",
+    "answer": "Strength training improves muscle mass, bone density, metabolism, posture, and overall body strength.",
+    "category": "Strength Training",
+    "keywords": ["strength training", "muscles", "fitness"]
+  }
+]

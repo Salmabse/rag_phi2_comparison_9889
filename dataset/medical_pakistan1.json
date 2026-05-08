@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What are the common symptoms of dengue fever?",
+    "answer": "Common symptoms of dengue fever include high fever, severe headache, pain behind the eyes, joint and muscle pain, nausea, vomiting, skin rash, and fatigue.",
+    "category": "Dengue",
+    "keywords": ["dengue", "fever", "mosquito", "viral infection"]
+  },
+  {
+    "id": 2,
+    "question": "How can dengue fever be prevented?",
+    "answer": "Dengue can be prevented by avoiding mosquito bites, using mosquito repellents, wearing full-sleeved clothes, and removing standing water around homes.",
+    "category": "Dengue",
+    "keywords": ["dengue prevention", "mosquito control", "health"]
+  },
+  {
+    "id": 3,
+    "question": "What are the symptoms of malaria?",
+    "answer": "Malaria symptoms include fever, chills, sweating, headache, nausea, vomiting, and body aches.",
+    "category": "Malaria",
+    "keywords": ["malaria", "fever", "mosquito"]
+  },
+  {
+    "id": 4,
+    "question": "What causes hepatitis in Pakistan?",
+    "answer": "Hepatitis in Pakistan is commonly caused by contaminated water, unsafe blood transfusions, reused syringes, and poor hygiene practices.",
+    "category": "Hepatitis",
+    "keywords": ["hepatitis", "liver disease", "infection"]
+  },
+  {
+    "id": 5,
+    "question": "What are the symptoms of hepatitis B and C?",
+    "answer": "Symptoms include fatigue, jaundice, abdominal pain, dark urine, nausea, and loss of appetite.",
+    "category": "Hepatitis",
+    "keywords": ["hepatitis B", "hepatitis C", "jaundice"]
+  },
+  {
+    "id": 6,
+    "question": "How can COVID-19 spread?",
+    "answer": "COVID-19 spreads through respiratory droplets when an infected person coughs, sneezes, or talks.",
+    "category": "COVID-19",
+    "keywords": ["covid", "coronavirus", "infection"]
+  },
+  {
+    "id": 7,
+    "question": "What are the common symptoms of COVID-19?",
+    "answer": "Common symptoms include fever, cough, sore throat, fatigue, breathing difficulty, and loss of taste or smell.",
+    "category": "COVID-19",
+    "keywords": ["covid symptoms", "virus", "respiratory disease"]
+  },
+  {
+    "id": 8,
+    "question": "What is typhoid fever?",
+    "answer": "Typhoid fever is a bacterial infection caused by Salmonella Typhi, usually spread through contaminated food and water.",
+    "category": "Typhoid",
+    "keywords": ["typhoid", "bacterial infection", "fever"]
+  },
+  {
+    "id": 9,
+    "question": "How can typhoid be prevented?",
+    "answer": "Typhoid can be prevented by drinking clean water, eating hygienic food, washing hands regularly, and vaccination.",
+    "category": "Typhoid",
+    "keywords": ["typhoid prevention", "clean water", "vaccination"]
+  },
+  {
+    "id": 10,
+    "question": "What are the symptoms of diabetes?",
+    "answer": "Symptoms of diabetes include increased thirst, frequent urination, fatigue, blurred vision, and slow wound healing.",
+    "category": "Diabetes",
+    "keywords": ["diabetes", "blood sugar", "health"]
+  },
+  {
+    "id": 11,
+    "question": "Why is diabetes increasing in Pakistan?",
+    "answer": "Diabetes is increasing due to unhealthy diet, lack of exercise, obesity, stress, and genetic factors.",
+    "category": "Diabetes",
+    "keywords": ["diabetes causes", "obesity", "lifestyle"]
+  },
+  {
+    "id": 12,
+    "question": "What are the symptoms of hypertension?",
+    "answer": "Hypertension may cause headaches, dizziness, chest pain, shortness of breath, or may remain symptomless.",
+    "category": "Hypertension",
+    "keywords": ["blood pressure", "hypertension", "heart"]
+  },
+  {
+    "id": 13,
+    "question": "How can high blood pressure be controlled?",
+    "answer": "High blood pressure can be controlled through exercise, reduced salt intake, stress management, and prescribed medication.",
+    "category": "Hypertension",
+    "keywords": ["blood pressure control", "exercise", "diet"]
+  },
+  {
+    "id": 14,
+    "question": "What are the symptoms of asthma?",
+    "answer": "Asthma symptoms include wheezing, coughing, chest tightness, and shortness of breath.",
+    "category": "Asthma",
+    "keywords": ["asthma", "breathing", "lungs"]
+  },
+  {
+    "id": 15,
+    "question": "What causes air pollution-related diseases in Pakistan?",
+    "answer": "Air pollution-related diseases are caused by vehicle smoke, industrial emissions, burning waste, and dust pollution.",
+    "category": "Respiratory Diseases",
+    "keywords": ["air pollution", "lungs", "respiratory"]
+  },
+  {
+    "id": 16,
+    "question": "What are the symptoms of tuberculosis (TB)?",
+    "answer": "TB symptoms include persistent cough, chest pain, fever, night sweats, and weight loss.",
+    "category": "Tuberculosis",
+    "keywords": ["TB", "tuberculosis", "lung infection"]
+  },
+  {
+    "id": 17,
+    "question": "How does tuberculosis spread?",
+    "answer": "Tuberculosis spreads through airborne droplets when an infected person coughs or sneezes.",
+    "category": "Tuberculosis",
+    "keywords": ["TB spread", "infection", "airborne disease"]
+  },
+  {
+    "id": 18,
+    "question": "What is stunting in children?",
+    "answer": "Stunting is impaired growth and development in children caused by poor nutrition and repeated infections.",
+    "category": "Nutrition",
+    "keywords": ["stunting", "malnutrition", "children health"]
+  },
+  {
+    "id": 19,
+    "question": "What causes malnutrition in Pakistan?",
+    "answer": "Malnutrition is caused by poverty, food insecurity, lack of awareness, and poor maternal health.",
+    "category": "Nutrition",
+    "keywords": ["malnutrition", "nutrition", "health"]
+  },
+  {
+    "id": 20,
+    "question": "Why is mental health becoming a concern in Pakistan?",
+    "answer": "Mental health issues are increasing due to stress, unemployment, social pressure, economic challenges, and lack of awareness.",
+    "category": "Mental Health",
+    "keywords": ["mental health", "stress", "depression"]
+  }
+]
